@@ -40,7 +40,7 @@ Ergebnis: `out/PEEK.GEO` und `out/en/PEEKEN.GEO`. Die Texte stehen in `app/texts
 
 ## Geprüft
 
-In GeoWorks 1.28 (deutsch) unter DOSBox-X, VGA 640 × 480, XMS: beide Sprachfassungen, alle Seiten, Sortieren, Rollen, Beenden der Applikation Rechner, Info, Hilfe, Vollbild, Symbolgröße, Verlassen. Nicht geprüft: 64K-Farbtreiber, echte Hardware, andere Kernel-Ausgaben.
+In GeoWorks 1.28 (deutsch) unter DOSBox-X, VGA 640 × 480, XMS: beide Sprachfassungen, alle Seiten, Sortieren, Rollen, Beenden der Applikation Rechner, Info, Hilfe, Vollbild, Symbolgröße, Verlassen. Läuft außerdem in Basebox mit dem 64K-Farbtreiber `BB72_64.GEO`. Nicht geprüft: echte Hardware, andere Kernel-Ausgaben.
 
 ## Lizenz
 
