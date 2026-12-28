@@ -1,0 +1,25 @@
+Peek fuer GeoWorks 1.* - Version 1.0
+====================================
+
+Zeigt laufende Programme, Bibliotheken und Treiber mit Speicher und
+Handles und kann Programme beenden.
+
+Installation
+  GeoWorks beenden, PEEK.GEO nach GEOWORKS\WORLD kopieren, GeoWorks
+  starten und im GeoManager "Peek" doppelklicken.
+  (Englische Fassung: PEEKEN.GEO)
+
+Bedienung
+  Klick auf Zeile         auswaehlen
+  Doppelklick, Eingabe    Weitere Informationen
+  Klick auf Spaltentitel  sortieren, noch einmal: umgekehrt
+  Pfeil links/rechts, Tab Karteireiter wechseln
+  Entf                    ausgewaehltes Programm beenden (mit Rueckfrage)
+  F5                      sofort aktualisieren
+  Esc                     zurueck zur Liste
+  F3                      Peek verlassen
+
+Mehr steht im Programm unter Hilfe.
+
+Copyright 2026 Johannes Moeller, Apache-Lizenz 2.0.
+Nach Peek fuer PC/GEOS Ensemble von Daniel Nesbitt (Apache-Lizenz 2.0).

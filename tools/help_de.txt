@@ -1,0 +1,61 @@
+# Hilfe zu Peek -> echtes Hilfefenster (tools/gen_helptext.py).
+# "H " Überschrift, "T " Text, "B " Aufzählung, "C " Fortsetzung,
+# "S " hervorgehoben, leere Zeile = Absatzende.
+S Zum Blättern in dieser Hilfe…
+B Die Bildlaufleiste rechts benutzen oder die Knöpfe Seite hoch und Seite runter unten im Fenster. Schließen oder Esc beendet die Hilfe.
+
+H WAS ZEIGT PEEK?
+T Peek zeigt, welche Programme, Bibliotheken und Treiber gerade geladen
+T sind und wie viel Speicher und wie viele Handles sie belegen. Handles
+T sind die Nummern, unter denen GEOS Speicherblöcke, Dateien und Threads
+T verwaltet. Ihre Zahl steht in der GEOS.INI unter handles.
+
+H DIE BALKEN OBEN
+B Speicher: der Heap von GEOS im Hauptspeicher bis 640 KB. Dunkelblau ist
+C fester Speicher, hellblau der übrige belegte, weiß der freie.
+B Handles: belegte und freie Handles.
+
+H DIE LISTEN
+B Anwendungen: alle laufenden Programme.
+B Prozesse: alles, was geladen ist, auch Bibliotheken, Treiber und der
+C Kernel.
+B Klick auf einen Spaltentitel: nach dieser Spalte sortieren. Noch ein
+C Klick kehrt die Reihenfolge um.
+B Klick auf eine Zeile oder Pfeiltasten: auswählen.
+B Doppelklick, Eingabe oder Weitere Informationen: Einzelheiten zeigen.
+B aktiv heißt, dass das Programm gerade Rechenzeit verbraucht hat.
+
+H HEAP
+T Der ganze Hauptspeicher als Bild, jede Zeile sind 32 KB. Links steht
+T das Segment. Ein Klick auf einen Block nennt Handle, Größe und Besitzer
+T und wählt diesen aus. Seine Blöcke erscheinen dann gelb und rot.
+
+H WEITERE INFORMATIONEN
+B Übersicht: Name, Art, Version, Aktivität und mehr.
+B Speicher: belegter, fester, ausgelagerter und verworfener Speicher,
+C dazu der höchste und niedrigste Wert, seit Peek läuft.
+B Threads: Priorität, CPU-Wert, Warteschlange und Stapel.
+B Abhängigkeiten: welche Bibliotheken benutzt werden und wer diese
+C Bibliothek benutzt.
+B Blöcke: jeder Speicherblock mit Größe, Ort und Inhalt. Als Ort steht bei
+C ausgelagerten Blöcken der Treiber, zum Beispiel XMS oder DISK.
+B Diagramm: der Heap mit den Blöcken dieses Programms.
+B Esc oder Zurück zur Liste führt zurück.
+
+H PROGRAMME BEENDEN
+T Beenden... oder die Taste Entf schickt dem ausgewählten Programm nach
+T einer Rückfrage dasselbe wie der Menüpunkt Verlassen. Das Programm kann
+T dann noch fragen, ob es etwas speichern soll. Ein abgestürztes Programm
+T reagiert darauf nicht. Bibliotheken, Treiber, der GeoManager und der
+T Startbildschirm sind geschützt.
+
+H MENÜ OPTIONEN
+B Jetzt aktualisieren (auch F5): sofort neu messen. Sonst geschieht das
+C alle zwei Sekunden.
+B Anhalten / Fortsetzen: die Anzeige bleibt stehen.
+
+H TASTEN
+B Pfeil hoch und runter: Zeile wählen
+B Pfeil links und rechts, Tab: Karteireiter wechseln
+B Eingabe: Weitere Informationen, Esc: zurück
+B Entf: Beenden, F5: aktualisieren

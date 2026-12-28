@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "peek",
+  "kind": "application",
+  "backend": "ensemble12",
+  "cpu": "8086",
+  "long_name": "Peek",
+  "token": "PEEK",
+  "sources": [ { "language": "nasm", "path": "peek.nasm" } ],
+  "view": { "width": 560, "height": 224 },
+  "native_runtime_tested": true
+}

@@ -1,0 +1,57 @@
+# Peek Help -> real help window (tools/gen_helptext.py), see help_de.txt
+S To page through this help…
+B Use the scroll bar on the right or the buttons Page Up and Page Down at the bottom. Close or Esc closes the help.
+
+H WHAT DOES PEEK SHOW?
+T Peek shows which programs, libraries and drivers are loaded and how much
+T memory and how many handles they use. Handles are the numbers by which
+T GEOS manages memory blocks, files and threads. How many there are is set
+T in GEOS.INI under handles.
+
+H THE BARS AT THE TOP
+B Memory: the GEOS heap in main memory up to 640 KB. Dark blue is fixed
+C memory, light blue the other used memory, white is free.
+B Handles: used and free handles.
+
+H THE LISTS
+B Applications: all running programs.
+B Processes: everything that is loaded, including libraries, drivers and
+C the kernel.
+B Click on a column title: sort by this column. Another click reverses the
+C order.
+B Click on a line or arrow keys: select.
+B Double-click, Enter or More Information: show details.
+B active means that the program has just used processor time.
+
+H HEAP
+T The whole main memory as a picture, 32 KB per line. The segment is on the
+T left. A click on a block names its handle, size and owner and selects the
+T owner. Its blocks then appear in yellow and red.
+
+H MORE INFORMATION
+B Overview: name, kind, version, activity and more.
+B Memory: used, fixed, swapped and discarded memory and the highest and
+C lowest value since Peek was started.
+B Threads: priority, CPU score, event queue and stack.
+B Dependencies: which libraries are used and who uses this library.
+B Blocks: every memory block with size, location and contents. For swapped
+C blocks the location is the driver, for example XMS or DISK.
+B Graph: the heap with the blocks of this program.
+B Esc or Back to List returns.
+
+H QUITTING PROGRAMS
+T Quit... or the Del key asks first and then sends the selected program the
+T same message as its menu item Exit. The program may still ask whether to
+T save something. A crashed program does not react. Libraries, drivers,
+T GeoManager and the Welcome screen are protected.
+
+H OPTIONS MENU
+B Refresh Now (also F5): measure at once. Otherwise this happens every two
+C seconds.
+B Pause / Continue: freezes the display.
+
+H KEYS
+B Up and down arrow: choose a line
+B Left and right arrow, Tab: change the tab
+B Enter: More Information, Esc: back
+B Del: Quit, F5: refresh
