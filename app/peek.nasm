@@ -430,8 +430,13 @@ quit_class:
 crit_names: db 'desktop welcome spool   ui      ',0
 
 ; ================================================================ Tabelle (Prozess)
+; Ein Fenster geht zu, CX = welches. Auch das Bild im Info-Dialog meldet sich
+; hier; dann bleibt die Tabelle natuerlich offen.
 view_closed:
+ cmp cx,[cs:v_win]
+ jne .info
  mov word [cs:v_win],0
+.info:
  mov di,PROCESS_CLASS
  KCALL 489
  retf

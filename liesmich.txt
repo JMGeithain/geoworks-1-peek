@@ -1,4 +1,4 @@
-Peek fuer GeoWorks 1.* - Version 1.0
+Peek fuer GeoWorks 1.* - Version 1.0.1
 ====================================
 
 Zeigt laufende Programme, Bibliotheken und Treiber mit Speicher und
